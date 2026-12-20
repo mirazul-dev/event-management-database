@@ -88,6 +88,10 @@ The `queries.sql` file contains four PostgreSQL queries:
 3. **Available Tech Events:** Filters upcoming tech events with available seats.
 4. **Ticket Sales and Revenue:** Calculates confirmed bookings, tickets sold, and revenue using GROUP BY, HAVING, COUNT, and SUM.
 
+## GitHub Repository
+
+[View EventHive GitHub Repository](https://github.com/mirazul-dev/event-management-database)
+
 ## ERD Diagram
 
 [View EventHive ERD Diagram](https://drawsql.app/teams/miraz-dev/diagrams/eventhive)
