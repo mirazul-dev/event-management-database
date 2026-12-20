@@ -71,13 +71,12 @@ Stores ticket booking information and maintains booking history.
 
 ## Table Relationships
 
-The database has the following relationships:
-
-1. **Users and Events (One-to-Many):** One organizer can create multiple events, but each event belongs to one organizer.
-2. **Users and Bookings (One-to-Many):** One user can make multiple bookings, but each booking belongs to one attendee.
-3. **Events and Bookings (One-to-Many):** One event can have multiple bookings, but each booking belongs to one event.
-
-The `bookings` table represents the Many-to-Many relationship between users and events.
+| Relationship | Forward | Reverse | Meaning |
+|---|:---:|:---:|---|
+| Users → Events | 1:N | N:1 | One organizer can create zero or more events. Each event belongs to one organizer. |
+| Users → Bookings | 1:N | N:1 | One attendee can make zero or more bookings. Each booking belongs to one attendee. |
+| Events → Bookings | 1:N | N:1 | One event can have zero or more bookings. Each booking belongs to one event. |
+| Users ↔ Events | M:N | M:N | A user can book many events, and an event can be booked by many users. The `bookings` table connects them and stores additional details such as ticket quantity, total price, and booking status. |
 
 ## ERD Diagram
 
