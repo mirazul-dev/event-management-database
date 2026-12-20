@@ -144,3 +144,11 @@ The `queries.sql` file contains four SQL queries.
 **Technology:** PostgreSQL  
 **Assignment:** Apollo Level 2 — B8A3  
 **Project:** EventHive — Database Design & SQL Queries
+
+## Conclusion
+
+EventHive is a PostgreSQL-based event management database designed to manage users, events, and ticket bookings efficiently.
+
+This project demonstrates practical knowledge of relational database design, primary and foreign keys, constraints, triggers, and SQL queries. It also provides a clear understanding of how users, events, and bookings are connected through database relationships.
+
+The project helped strengthen my understanding of PostgreSQL and real-world database management.
